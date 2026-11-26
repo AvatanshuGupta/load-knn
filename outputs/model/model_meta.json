@@ -1,0 +1,39 @@
+{
+  "feature_names": [
+    "Vrms",
+    "Irms",
+    "P",
+    "Q1",
+    "S",
+    "PF",
+    "phi_deg",
+    "Zmag",
+    "THD_V",
+    "THD_I",
+    "V_L0",
+    "I_L0",
+    "P_L0",
+    "V_L1",
+    "I_L1",
+    "P_L1",
+    "V_L2",
+    "I_L2",
+    "P_L2",
+    "V_L3",
+    "I_L3",
+    "P_L3"
+  ],
+  "classes": [
+    "C",
+    "L",
+    "LC",
+    "R",
+    "RC",
+    "RL",
+    "RLC"
+  ],
+  "k": 7,
+  "weights": "distance",
+  "standardize": false,
+  "target": "circuit"
+}
